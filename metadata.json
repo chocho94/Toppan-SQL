@@ -1,0 +1,8 @@
+{
+  "name": "DataPulse BI Engine",
+  "description": "Enterprise-grade data analysis engine that transforms raw CSV exports into executive dashboards with AI-powered metrics and Japanese summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
